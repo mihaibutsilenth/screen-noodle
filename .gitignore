@@ -1,2 +1,4 @@
 # Made by build.cmd
 *.exe
+# Kept in the repo so people can download it
+!ScreenNoodle-Setup.exe

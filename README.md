@@ -4,6 +4,12 @@ Draw, write and place pictures on top of anything on your Windows screen: games,
 
 Only left click draws. Right click, the mouse wheel and the keyboard still go to the game or app underneath, so you can keep moving while you draw.
 
+## Download
+
+**[Download the installer](https://github.com/mihaibutsilenth/screen-noodle/raw/main/ScreenNoodle-Setup.exe)**, open it and click **Install**. It works on 64-bit Windows 10 (version 1607 or newer) and Windows 11, and doesn't need administrator rights.
+
+The installer isn't signed, so Windows may show a "Windows protected your PC" message. Click **More info**, then **Run anyway**. If you prefer, you can [build it yourself](#build-it-yourself).
+
 ## What it does
 
 - **Draw:** pen, highlighter, line, arrow, rectangle, circle and eraser, in 7 colors and 3 sizes.
